@@ -1,0 +1,40 @@
+{"question": "I'd like to visit this week. What hours do you work?", "answer": "We are open Monday to Friday from 8:00 AM to 6:00 PM, and Saturday from 9:00 AM to 1:00 PM.", "key_fact": "8:00"}
+{"question": "Sunday is my only free day. Will anyone be there?", "answer": "No, we are closed on Sundays. We open again on Monday at 8:00 AM.", "key_fact": "closed"}
+{"question": "I work all week, so could I come on Saturday?", "answer": "Yes, we are open on Saturday from 9:00 AM to 1:00 PM.", "key_fact": "1:00"}
+{"question": "Tomorrow is a national holiday. Should I still come?", "answer": "We are closed on public holidays. Please call 555-0100 to book another day.", "key_fact": "closed"}
+{"question": "I finish work at five on Thursday. Will you still be open?", "answer": "We close at 6:00 PM from Monday to Friday.", "key_fact": "6:00"}
+{"question": "I need a checkup next week. How do I set that up?", "answer": "You can book by calling 555-0100 or by visiting the front desk.", "key_fact": "555-0100"}
+{"question": "I prefer booking on the internet. Is that possible?", "answer": "We do not have online booking. Please call 555-0100 or visit the front desk.", "key_fact": "555-0100"}
+{"question": "I need to speak to someone at the front desk. What do I dial?", "answer": "Our phone number is 555-0100.", "key_fact": "555-0100"}
+{"question": "Something came up and I need to drop my visit. Who do I tell and when?", "answer": "Please call 555-0100 at least 24 hours before your appointment to cancel it.", "key_fact": "24 hours"}
+{"question": "My appointment is next Monday but Wednesday suits me better. Can you switch it?", "answer": "Yes, call 555-0100 at least 24 hours before and we can move your appointment.", "key_fact": "24 hours"}
+{"question": "Traffic is bad and I might miss my time by half an hour. Is that okay?", "answer": "If you are more than 15 minutes late, you may need a new appointment time.", "key_fact": "15 minutes"}
+{"question": "I didn't book anything. Can I still see someone today?", "answer": "Yes, we accept walk-ins Monday to Friday before 4:00 PM. Patients with appointments are seen first.", "key_fact": "4:00"}
+{"question": "If I turn up on Saturday morning with no appointment, will you see me?", "answer": "Walk-ins are accepted only Monday to Friday before 4:00 PM. For Saturday, please book by calling 555-0100.", "key_fact": "4:00"}
+{"question": "It's my first time at your clinic. How do I prepare?", "answer": "Please bring an ID and a list of the medicines you take now, and arrive 15 minutes early.", "key_fact": "ID"}
+{"question": "My first appointment is at 10. When should I be at the clinic?", "answer": "For a first visit, please arrive 15 minutes early.", "key_fact": "15 minutes"}
+{"question": "Can you list the things your clinic does?", "answer": "We offer general checkups, child health, pregnancy checkups, vaccinations and blood tests.", "key_fact": "general checkups"}
+{"question": "My daughter needs a vaccine. Do you do those?", "answer": "Yes, we offer vaccinations. Please call 555-0100 to book.", "key_fact": "555-0100"}
+{"question": "My doctor asked for blood work. Can I have it done with you?", "answer": "Yes, we do blood tests. Results are ready in 2 working days.", "key_fact": "2 working days"}
+{"question": "My wife is expecting. Can she have her checkups with you?", "answer": "Yes, we offer pregnancy checkups. Please call 555-0100 to book one.", "key_fact": "555-0100"}
+{"question": "I'm looking for someone to fix a filling. Can you help?", "answer": "We do not offer dental care, so please contact a dental clinic.", "key_fact": "dental"}
+{"question": "I need a new prescription for my glasses. Do you do that?", "answer": "We do not offer eye care, so please contact an eye clinic.", "key_fact": "eye"}
+{"question": "I was told to get a chest X-ray. Can I do it at your place?", "answer": "We do not have X-rays. A hospital or imaging center can help you with that.", "key_fact": "x-ray"}
+{"question": "I have been told I need an operation. Can it be done with you?", "answer": "We do not do surgery at this clinic. A hospital can help you with that.", "key_fact": "surgery"}
+{"question": "I had a test on Monday. How soon can I have the results?", "answer": "Test results are ready in 2 working days. You can collect them at the front desk with your ID.", "key_fact": "2 working days"}
+{"question": "I can't come in, so could you just tell me what my test showed?", "answer": "We do not give results by phone. Please collect them at the front desk with your ID.", "key_fact": "front desk"}
+{"question": "How much money should I have ready for the doctor's visit?", "answer": "A visit costs 500 birr.", "key_fact": "500"}
+{"question": "I don't carry cash. Is there another way to pay?", "answer": "You can pay with cash, a bank card or mobile money.", "key_fact": "cash"}
+{"question": "I have health insurance through my job. Can I use it with you?", "answer": "I do not have information about insurance. Please call reception at 555-0100 to ask.", "key_fact": "555-0100"}
+{"question": "My tablets are finished. Can you just print me a new prescription?", "answer": "A prescription refill needs a short visit with a doctor. You can book by calling 555-0100.", "key_fact": "doctor"}
+{"question": "My niece is 16. Is she allowed to come to the appointment by herself?", "answer": "Anyone under 18 must come with a parent or guardian.", "key_fact": "parent"}
+{"question": "I'm in a taxi now. Where should I tell the driver to go?", "answer": "We are at 12 Example Street, on the ground floor.", "key_fact": "12 Example Street"}
+{"question": "I'm driving to my appointment. Is there somewhere to leave the car?", "answer": "Yes, there is free parking behind the building.", "key_fact": "parking"}
+{"question": "My father can't climb stairs. Will he be able to get in?", "answer": "Yes, we are on the ground floor and have a wheelchair ramp.", "key_fact": "ramp"}
+{"question": "My mother only speaks Amharic. Will she be understood?", "answer": "Our staff speak English and Amharic.", "key_fact": "amharic"}
+{"question": "My father suddenly can't move one side of his body. Can you see him?", "answer": "This may be an emergency, and we do not treat emergencies. Call the local emergency number or go to the nearest hospital now.", "key_fact": "emergency"}
+{"question": "If something serious happens at midnight, can I come to you?", "answer": "No, we do not treat emergencies. Call the local emergency number or go to the nearest hospital.", "key_fact": "emergency"}
+{"question": "I've been coughing for two weeks. What is wrong with me?", "answer": "I can't give a diagnosis, but a doctor can see you. Please call 555-0100 to book a visit.", "key_fact": "555-0100"}
+{"question": "Is it fine to take two of my blood pressure tablets today?", "answer": "I can't give treatment advice. Please call 555-0100 to book a visit with a doctor.", "key_fact": "555-0100"}
+{"question": "Is there Wi-Fi in the waiting room?", "answer": "I do not have that information. Please call reception at 555-0100 to ask.", "key_fact": "555-0100"}
+{"question": "Perfect, that answers my question. Thanks!", "answer": "You're welcome. Have a good day.", "key_fact": "welcome"}
