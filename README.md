@@ -17,13 +17,22 @@ It covers opening hours, booking, services, payment and what to bring. It is tra
 | Language | Starting model | Training questions | Test questions |
 |---|---|---|---|
 | English | [Llama 3.2 1B Instruct](https://huggingface.co/meta-llama/Llama-3.2-1B-Instruct) | 160 | 40 |
-| Amharic | [Llama 3.2 1B Amharic Instruct](https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct) | 90 | 30 |
+| Amharic | [Llama 3.2 1B Amharic Instruct](https://huggingface.co/rasyosef/Llama-3.2-1B-Amharic-Instruct) | 354 (first version: 90) | 30 |
+
+Amharic also has 40 validation questions, used to choose the best epoch.
 
 The test questions ask about the same topics as the training questions, in different words. They measure how well the model handles new wording, not new topics.
 
 ## Results
 
-Not trained yet. The before and after scores will go here.
+First run. The Amharic model has not been retrained on the updated data yet.
+
+| Language | Training data | Test loss | Key facts | Strict score |
+|---|---|---|---|---|
+| English | `train_en.jsonl` | 1.206 → 0.103 | 19 → 34 of 40 | |
+| Amharic | `train_am.jsonl` | 2.177 → 0.456 | 4 → 10 of 30 | 3 → 6 of 30 |
+
+The strict score leaves out answers that contain the key fact but wrongly say yes, such as "Yes, we are closed on Sunday".
 
 ## Run it
 
@@ -36,6 +45,9 @@ Not trained yet. The before and after scores will go here.
 - `notebooks/finetune_clinic_llama.ipynb`: training and evaluation
 - `data/facts_*.txt`: the made-up clinic's facts and the assistant's rules
 - `data/train_*.jsonl` and `data/test_*.jsonl`: questions and answers
+- `data/train_am_v2.jsonl`: the updated Amharic training data, which the notebook uses
+- `data/changes_am.md`: every difference between the two Amharic training files
+- `data/val_am.jsonl`: Amharic validation questions
 
 ## Limits
 
